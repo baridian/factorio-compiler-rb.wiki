@@ -7,7 +7,7 @@
 
 [parser native reduced backhaus-naur form (bbnf)](https://github.com/baridian/factorio-compiler-rb/wiki/parser-native-reduced-backhaus-naur-form-(bbnf))
 
-parser ebnf (with restrictions)
+[parser ebnf (with restrictions)](https://github.com/baridian/factorio-compiler-rb/wiki/Parser-ebnf-(with-restrictions))
 
 factorio hardware description language (fhdl)
 
