@@ -11,7 +11,7 @@
 
 [factorio hardware description language (fhdl)](https://github.com/baridian/factorio-compiler-rb/wiki/Factorio-Hardware-Description-Language)
 
-factorio intermediate code
+[factorio intermediate code](https://github.com/baridian/factorio-compiler-rb/wiki/Factorio-Intermediate-code-language)
 
 # High level overview:
 ## main
