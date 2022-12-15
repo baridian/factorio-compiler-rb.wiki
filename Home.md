@@ -9,7 +9,7 @@
 
 [parser ebnf (with restrictions)](https://github.com/baridian/factorio-compiler-rb/wiki/Parser-ebnf-(with-restrictions))
 
-factorio hardware description language (fhdl)
+[factorio hardware description language (fhdl)](https://github.com/baridian/factorio-compiler-rb/wiki/Factorio-Hardware-Description-Language)
 
 factorio intermediate code
 
