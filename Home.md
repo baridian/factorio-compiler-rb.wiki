@@ -39,17 +39,17 @@ an LR(1) parser.
 rules are read in in bbnf, defining a left hand nonterminal and right hand lexemes. A rule in bbnf reduces the right hand terms down to the left hand term. The parser begins generation by finding all the rules that define __FINAL__, a special rule that marks the complete grammar. Once these rules have been collected, the parser generator places markers at the start of each rule. These rules are then "expanded", meaning if the marker is in front of a nonterminal, that nonterminal's rule is added to the state with a marker at the front. This is repeated until all the terminal leaves are reached.
 ```
 grammar rules:
-\_\_FINAL\_\_=expression
+__FINAL__=expression
 expression=term,operator,value
 term=value
 operator=plus
 operator=minus
 
 rules defining final:
-\_\_FINAL\_\_=^expression
+__FINAL__=^expression
 
 expansion:
-\_\_FINAL\_\_=expression
+__FINAL__=expression
 expression=^term,operator,value
 term=^value
 ```
@@ -59,11 +59,11 @@ To generate the next state, we move the cursor forward one position and include 
 We continue like this until all the states have been generated. below are the states for the example:
 ```
 state 0:
-\_\_FINAL\_\_=^expression
+__FINAL__=^expression
 expression=^term,operator,value
 term=^value
 state 1:
-\_\_FINAL\_\_=expression^
+__FINAL__=expression^
 state 2:
 expression=term^operator,value
 operator=^plus
