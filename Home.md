@@ -5,7 +5,7 @@
 # languages:
 lexer regex def
 
-parser native reduced backhaus-naur form (bbnf)
+[parser native reduced backhaus-naur form (bbnf)](https://github.com/baridian/factorio-compiler-rb/wiki/parser-native-reduced-backhaus-naur-form-(bbnf))
 
 parser ebnf (with restrictions)
 
