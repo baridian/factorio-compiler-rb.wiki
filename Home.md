@@ -4,9 +4,13 @@
 
 # languages:
 lexer regex def
+
 parser native reduced backhaus-naur form (bbnf)
+
 parser ebnf (with restrictions)
+
 factorio hardware description language (fhdl)
+
 factorio intermediate code
 
 # High level overview:
