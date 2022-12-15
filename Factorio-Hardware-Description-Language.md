@@ -57,10 +57,11 @@ So the value of output exists on the same circuit network as set, enable, input 
 
 This is accomplished by placing all the inputs to a block in a conditional in the same circuit network that's separate from the top level circuit network. When the if expression is true, it flips a decider combinator that allows everything in the top level to pass into that block.
 
-There may be another block in there, but again access is controlled by that conditional's expression.
+There may be another block in there, but again access is controlled by that conditional's expression. conditionals can appear as an if statement and a block or as an if else statement. There currently is not support for else if. 
 
-The return statement controls what signals are passed through into a seperate circuit for the output. This is then tied into the caller circuit.
-
+The return statement controls what signals are passed through into a separate circuit for the output. This is then tied into the caller circuit.
+## Expressions
+All C operators are supported with the same operator precedence, except >= and <=, because of an oversight. This will be corrected eventually. The behaviour can be modelled using > || ==. 
 ## The main circuit
 
 the main circuit, the one at the bottom, is the only one that matters. As it calls other circuits, those are built separately and tied in. If a circuit isnt called by any other circuits that are eventually called by the main circuit, it will not be in the output circuit. 
