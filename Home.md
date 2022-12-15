@@ -33,9 +33,9 @@ Once a string matches, that segment of the string is sliced off, wrapped up with
 
 If the string cannot be matched against any rule, an error is raised.
 
-# parse
+## parse
 an LR(1) parser.
-## generation
+### generation
 rules are read in in bbnf, defining a left hand nonterminal and right hand lexemes. A rule in bbnf reduces the right hand terms down to the left hand term. The parser begins generation by finding all the rules that define __FINAL__, a special rule that marks the complete grammar. Once these rules have been collected, the parser generator places markers at the start of each rule. These rules are then "expanded", meaning if the marker is in front of a nonterminal, that nonterminal's rule is added to the state with a marker at the front. This is repeated until all the terminal leaves are reached.
 ```
 grammar rules:
@@ -87,7 +87,7 @@ For all the states that have the cursor in front of a terminal, place a shift-X 
 For all the states that have the cursor in front a non-terminal, place a goto-X in the cell for the current state and the non-terminal, where X marks the state that shows the marker now *after* that non-terminal as it traverses the expression.
 
 Identical states can now be removed and reduced down.
-## running the parser
+### running the parser
 now that the table has been generated, running the parser is relatively simple. With the array of lexemes acting as a queue, peek at the lexeme at the front. This is the lookahead. start in state 0. The stack at the start is empty.
 
 If the lexeme on the top of the stack is a non-terminal and has a goto, push the current state onto the stack and goto the state.
@@ -100,7 +100,7 @@ If the action at the current state and the lookahead is DONE, exit the parser an
 
 If there is no action, raise an error. The input is invalid or the parser grammar is wrong.
 
-# codegen
+## codegen
 
 Code generation is accomplished via tree transformations. Small rules are written that show various smaller trees. each rule has a reduction to turn that tree into a single lexeme, a rule to show what the new content is for the new lexeme, a rule for what the new contextual info is thats also stored in the lexeme, and a rule for what to output. When no rules can be applied to reduce the tree an error is raised. The code generator reduces the tree down to a single lexeme then returns the output.
 The code generator simply looks for places to apply these rules and does so continuously.
