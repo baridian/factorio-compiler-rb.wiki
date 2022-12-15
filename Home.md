@@ -3,7 +3,7 @@
 ![](https://media.discordapp.net/attachments/722278466380365864/1052703031478722670/image.png)
 
 # languages:
-lexer regex def
+[lexer regex def](https://github.com/baridian/factorio-compiler-rb/wiki/Lexer-regex-def)
 
 [parser native reduced backhaus-naur form (bbnf)](https://github.com/baridian/factorio-compiler-rb/wiki/parser-native-reduced-backhaus-naur-form-(bbnf))
 
